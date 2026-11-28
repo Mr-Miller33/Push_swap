@@ -3,27 +3,20 @@
 int main(int argc, char **argv)
 {
 	t_stack *a;
+	t_stack *b;
 	float disorder;
 
 	a = create_stack();
-	if (!a || argc < 2)
+	b = create_stack();
+	if (!a || !b || argc < 2)
 		return 0;
 	a = checker_parse(argc, argv);
+	if (!checker_read(a, b))
+    	write(2, "Error\n", 6);
+	else if (is_sorted(a) && b->size == 0)
+    	write(1, "OK\n", 3);
+	else
+    	write(1, "KO\n", 3);
 
-	//while (a->top)
-	//{
-	//	ft_printf("%d\n",a->top->value);
-	//	a->top = a->top->next;
-	//}
-
-	//if (is_sorted(a) || (diosrder == 0))
-	//{
-	//	ft_dprintf(2, "OK");
-	//}
-	//else
-	//{
-	//	ft_dprintf(2, "KO");
-	//}
-	
 	return 0;
 }
