@@ -95,7 +95,6 @@ int		parse_integer(char *arg, int *value);
 int		has_duplicate(t_stack *stack, int value);
 
 /* HELPERS */
-long long	ft_atoi(const char *nptr);
 size_t		ft_count_words(char const *s, char sep);
 size_t		ft_sqrt(size_t n);
 char		**ft_split(char const *s, char sep);
