@@ -5,11 +5,15 @@ int main(int argc, char **argv)
 	t_stack *a;
 	t_stack *b;
 
-	a = create_stack();
 	b = create_stack();
-	if (!a || !b || argc < 2)
+	if (!b || argc < 2)
 		return 0;
 	a = checker_parse(argc, argv);
+	if (!a)
+	{
+		ft_dprintf(2, "Error\n");
+		return 1;
+	}
 	if (!checker_read(a, b))
     	write(2, "Error\n", 6);
 	else if (is_sorted(a) && b->size == 0)
