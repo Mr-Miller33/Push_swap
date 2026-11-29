@@ -15,7 +15,7 @@ int main(int argc, char **argv)
 		return (1);
 	}
 	init_disorder = disorder(stack);
-	algo_selector(options.strategy, stack, options.bench, init_disorder);
+	algo_selector(options.strategy, stack, init_disorder);
 	if (options.bench == 1)
 		bench_display(stack, &options, init_disorder);
 	free_stack(stack);
