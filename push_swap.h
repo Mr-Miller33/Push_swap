@@ -106,10 +106,10 @@ float	disorder(t_stack *stack);
 
 /* ALGORITHMS */
 char	*algo_printer(int selection);
-void	algo_selector(int selection, t_stack *a, int bench, float disorder);
-void	selection_sort(t_stack *stack, int bench);
-void	chunk_sort(t_stack *A, size_t digit_nb, int bench);
-void	radix_sort(t_stack *a, int bench);
+void	algo_selector(int selection, t_stack *a, float disorder);
+void	selection_sort(t_stack *stack);
+void	chunk_sort(t_stack *A, size_t digit_nb);
+void	radix_sort(t_stack *a);
 int		is_sorted(t_stack *stack);
 
 /* BENCH */

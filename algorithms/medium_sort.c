@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium_sort.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: moslaoui <moslaoui@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ael-barh <ael-barh@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 15:13:56 by moslaoui          #+#    #+#             */
-/*   Updated: 2026/11/27 17:30:17 by moslaoui         ###   ########.fr       */
+/*   Updated: 2026/11/29 15:16:42 by ael-barh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ static void	assign_index(t_node *node)
 	}
 }
 
-static void	push_chunks(t_stack *a, t_stack *b, int chunk_size, int bench)
+static void	push_chunks(t_stack *a, t_stack *b, int chunk_size)
 {
 	int	pushed;
 
@@ -41,18 +41,18 @@ static void	push_chunks(t_stack *a, t_stack *b, int chunk_size, int bench)
 	{
 		if (a->top->index <= pushed)
 		{
-			pb(a, b, bench);
+			pb(a, b);
 			if (b->size > 1)
-				rb(b, a, bench);
+				rb(b, a);
 			pushed++;
 		}
 		else if (a->top->index <= pushed + chunk_size)
 		{
-			pb(a, b, bench);
+			pb(a, b);
 			pushed++;
 		}
 		else
-			ra(a, bench);
+			ra(a);
 	}
 }
 
@@ -80,7 +80,7 @@ static int	find_position(t_stack *b)
 	return (max_pos);
 }
 
-static void	push_back(t_stack *a, t_stack *b, int bench)
+static void	push_back(t_stack *a, t_stack *b)
 {
 	int	pos;
 	int	b_size;
@@ -93,7 +93,7 @@ static void	push_back(t_stack *a, t_stack *b, int bench)
 		{
 			while (pos > 0)
 			{
-				rb(b, a, bench);
+				rb(b, a);
 				pos--;
 			}
 		}
@@ -101,15 +101,15 @@ static void	push_back(t_stack *a, t_stack *b, int bench)
 		{
 			while (pos < b->size)
 			{
-				rrb(b, a, bench);
+				rrb(b, a);
 				pos++;
 			}
 		}
-		pa(a, b, bench);
+		pa(a, b);
 	}
 }
 
-void	chunk_sort(t_stack *a, size_t digit_nb, int bench)
+void	chunk_sort(t_stack *a, size_t digit_nb)
 {
 	int			chunk_size;
 	t_stack		*b;
@@ -121,7 +121,7 @@ void	chunk_sort(t_stack *a, size_t digit_nb, int bench)
 		return ;
 	chunk_size = (ft_sqrt(digit_nb) * 14) / 10;
 	assign_index(a->top);
-	push_chunks(a, b, chunk_size, bench);
-	push_back(a, b, bench);
+	push_chunks(a, b, chunk_size);
+	push_back(a, b);
 	free(b);
 }

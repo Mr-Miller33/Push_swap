@@ -23,7 +23,7 @@ static void	give_node_index(t_stack *a)
 	}
 }
 
-void	radix_sort(t_stack *a, int bench)
+void	radix_sort(t_stack *a)
 {
 	t_stack	*b;
 	int		size;
@@ -48,13 +48,13 @@ void	radix_sort(t_stack *a, int bench)
 		while (j < size)
 		{
 			if (((a->top->index >> i) & 1) == 1)
-				ra(a, bench);
+				ra(a);
 			else
-				pb(a, b, bench);
+				pb(a, b);
 			j++;
 		}
 		while (b->size > 0)
-			pa(a, b, bench);
+			pa(a, b);
 		i++;
 	}
 	free_stack(b);

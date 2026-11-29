@@ -25,7 +25,7 @@ static int	find_pos(t_stack *a)
 	return (min_pos);
 }
 
-static void	bring_to_top_a(t_stack *a, int pos, int bench)
+static void	bring_to_top_a(t_stack *a, int pos)
 {
 	int	steps;
 
@@ -34,7 +34,7 @@ static void	bring_to_top_a(t_stack *a, int pos, int bench)
 		steps = pos - 1;
 		while (steps > 0)
 		{
-			ra(a, bench);
+			ra(a);
 			steps--;
 		}
 	}
@@ -43,13 +43,13 @@ static void	bring_to_top_a(t_stack *a, int pos, int bench)
 		steps = a->size - pos + 1;
 		while (steps > 0)
 		{
-			rra(a, bench);
+			rra(a);
 			steps--;
 		}
 	}
 }
 
-void	selection_sort(t_stack *a, int bench)
+void	selection_sort(t_stack *a)
 {
 	t_stack	*b;
 	int		pos;
@@ -63,10 +63,10 @@ void	selection_sort(t_stack *a, int bench)
 	{
 		pos = find_pos(a);
 		if (pos != 1)
-			bring_to_top_a(a, pos, bench);
-		pb(a, b, bench);
+			bring_to_top_a(a, pos);
+		pb(a, b);
 	}
 	while (b->size > 0)
-		pa(a, b, bench);
+		pa(a, b);
 	free_stack(b);
 }
