@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   pa.c                                               :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: moslaoui <moslaoui@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ael-barh <ael-barh@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 10:45:04 by moslaoui          #+#    #+#             */
-/*   Updated: 2026/11/26 09:00:47 by moslaoui         ###   ########.fr       */
+/*   Updated: 2026/11/29 15:09:41 by ael-barh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void pa(t_stack *a, t_stack *b, int bench)
+void pa(t_stack *a, t_stack *b)
 {
 	t_node *tmp;
 
@@ -24,6 +24,6 @@ void pa(t_stack *a, t_stack *b, int bench)
 	b->size--;
 	a->op_count[P_A]++;
 	a->op_count[TOTAL_OP]++;
-	if (bench == 0)
-		ft_printf("pa\n");
+	
+	ft_printf("pa\n");
 }

@@ -1,6 +1,6 @@
 #include "push_swap.h"
 
-void pb(t_stack *a, t_stack *b, int bench)
+void pb(t_stack *a, t_stack *b)
 {
 	t_node *tmp;
 
@@ -12,6 +12,6 @@ void pb(t_stack *a, t_stack *b, int bench)
 	a->size--;
 	a->op_count[P_B]++;
 	a->op_count[TOTAL_OP]++;
-	if (bench == 0)
-		ft_printf("pb\n");
+
+	ft_printf("pb\n");
 }

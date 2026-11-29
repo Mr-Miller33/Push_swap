@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   rra.c                                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: moslaoui <moslaoui@student.42.fr>          +#+  +:+       +#+        */
+/*   By: ael-barh <ael-barh@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 17:35:55 by moslaoui          #+#    #+#             */
-/*   Updated: 2026/11/24 17:55:00 by moslaoui         ###   ########.fr       */
+/*   Updated: 2026/11/29 15:10:35 by ael-barh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,6 @@ void rra(t_stack *a, int bench)
 	reverse_rotate_stack(a);
 	a->op_count[RR_A]++;
 	a->op_count[TOTAL_OP]++;
-	if (bench == 0)
-		ft_printf("rra\n");
+
+	ft_printf("rra\n");
 }
