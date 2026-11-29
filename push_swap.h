@@ -115,4 +115,6 @@ int		is_sorted(t_stack *stack);
 /* BENCH */
 void	bench_display(t_stack *A, t_options *opt, float init_disorder);
 
+
+
 #endif

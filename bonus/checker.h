@@ -5,8 +5,9 @@
 #include "push_swap.h"
 
 //bonus functions
-int main(int argc, char **argv);
 t_stack	*checker_parse(int argc, char **argv);
+int	checker_read(t_stack *a, t_stack *b);
+int	checker_execute(char *line, t_stack *a, t_stack *b);
 
 
 #endif

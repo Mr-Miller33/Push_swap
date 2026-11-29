@@ -4,7 +4,6 @@ int main(int argc, char **argv)
 {
 	t_stack *a;
 	t_stack *b;
-	float disorder;
 
 	a = create_stack();
 	b = create_stack();
