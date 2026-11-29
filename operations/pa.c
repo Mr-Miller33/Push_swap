@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-void pa(t_stack *a, t_stack *b)
+void pa(t_stack *a, t_stack *b, int silent)
 {
 	t_node *tmp;
 
@@ -25,5 +25,6 @@ void pa(t_stack *a, t_stack *b)
 	a->op_count[P_A]++;
 	a->op_count[TOTAL_OP]++;
 	
-	ft_printf("pa\n");
+	if (!silent)
+		ft_printf("pa\n");
 }

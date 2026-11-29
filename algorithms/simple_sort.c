@@ -34,7 +34,7 @@ static void	bring_to_top_a(t_stack *a, int pos)
 		steps = pos - 1;
 		while (steps > 0)
 		{
-			ra(a);
+			ra(a, 0);
 			steps--;
 		}
 	}
@@ -43,7 +43,7 @@ static void	bring_to_top_a(t_stack *a, int pos)
 		steps = a->size - pos + 1;
 		while (steps > 0)
 		{
-			rra(a);
+			rra(a, 0);
 			steps--;
 		}
 	}
@@ -64,9 +64,9 @@ void	selection_sort(t_stack *a)
 		pos = find_pos(a);
 		if (pos != 1)
 			bring_to_top_a(a, pos);
-		pb(a, b);
+		pb(a, b, 0);
 	}
 	while (b->size > 0)
-		pa(a, b);
+		pa(a, b, 0);
 	free_stack(b);
 }

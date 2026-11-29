@@ -1,6 +1,6 @@
 #include "push_swap.h"
 
-void rb(t_stack *b,t_stack *a)
+void rb(t_stack *b,t_stack *a, int silent)
 {
 	if (!a || !b || b->size < 2)
 		return ;
@@ -8,5 +8,6 @@ void rb(t_stack *b,t_stack *a)
 	a->op_count[R_B]++;
 	a->op_count[TOTAL_OP]++;
 
-	ft_printf("rb\n");
+	if (!silent)
+		ft_printf("rb\n");
 }

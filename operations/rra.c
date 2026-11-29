@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-void rra(t_stack *a)
+void rra(t_stack *a, int silent)
 {
 	if (!a || a->size < 2)
 		return ;
@@ -20,5 +20,6 @@ void rra(t_stack *a)
 	a->op_count[RR_A]++;
 	a->op_count[TOTAL_OP]++;
 
-	ft_printf("rra\n");
+	if (!silent)
+		ft_printf("rra\n");
 }

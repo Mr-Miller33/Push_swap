@@ -1,11 +1,5 @@
 #include "checker.h"
 
-/*
-** Returns:
-**  1 = a complete instruction was read
-**  0 = EOF, no more instructions
-** -1 = invalid input or read error
-*/
 static int	read_instruction(char line[4])
 {
 	char	c;

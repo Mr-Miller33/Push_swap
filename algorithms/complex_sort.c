@@ -48,13 +48,13 @@ void	radix_sort(t_stack *a)
 		while (j < size)
 		{
 			if (((a->top->index >> i) & 1) == 1)
-				ra(a);
+				ra(a, 0);
 			else
-				pb(a, b);
+				pb(a, b, 0);
 			j++;
 		}
 		while (b->size > 0)
-			pa(a, b);
+			pa(a, b, 0);
 		i++;
 	}
 	free_stack(b);

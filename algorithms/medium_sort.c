@@ -41,18 +41,18 @@ static void	push_chunks(t_stack *a, t_stack *b, int chunk_size)
 	{
 		if (a->top->index <= pushed)
 		{
-			pb(a, b);
+			pb(a, b, 0);
 			if (b->size > 1)
-				rb(b, a);
+				rb(b, a, 0);
 			pushed++;
 		}
 		else if (a->top->index <= pushed + chunk_size)
 		{
-			pb(a, b);
+			pb(a, b, 0);
 			pushed++;
 		}
 		else
-			ra(a);
+			ra(a, 0);
 	}
 }
 
@@ -93,7 +93,7 @@ static void	push_back(t_stack *a, t_stack *b)
 		{
 			while (pos > 0)
 			{
-				rb(b, a);
+				rb(b, a, 0);
 				pos--;
 			}
 		}
@@ -101,11 +101,11 @@ static void	push_back(t_stack *a, t_stack *b)
 		{
 			while (pos < b->size)
 			{
-				rrb(b, a);
+				rrb(b, a, 0);
 				pos++;
 			}
 		}
-		pa(a, b);
+		pa(a, b, 0);
 	}
 }
 

@@ -76,17 +76,17 @@ int		ft_dprintf(int fd, const char *format, ...);
 void	reverse_rotate_stack(t_stack *stack);
 void	rotate_stack(t_stack *stack);
 void	swap_stack(t_stack *stack);
-void 	pa(t_stack *a, t_stack *b);
-void 	pb(t_stack *a, t_stack *b);
-void 	sa(t_stack *a);
-void 	sb(t_stack *b,t_stack *a);
-void 	ss(t_stack *a, t_stack *b);
-void 	ra(t_stack *a);
-void 	rb(t_stack *b,t_stack *a);
-void 	rr(t_stack *a, t_stack *b);
-void 	rra(t_stack *a);
-void 	rrb(t_stack *b,t_stack *a);
-void 	rrr(t_stack *a, t_stack *b);
+void	pa(t_stack *a, t_stack *b, int silent);
+void	pb(t_stack *a, t_stack *b, int silent);
+void	sa(t_stack *a, int silent);
+void	sb(t_stack *b,t_stack *a, int silent);
+void	ss(t_stack *a, t_stack *b, int silent);
+void	ra(t_stack *a, int silent);
+void	rb(t_stack *b,t_stack *a, int silent);
+void	rr(t_stack *a, t_stack *b, int silent);
+void	rra(t_stack *a, int silent);
+void	rrb(t_stack *b,t_stack *a, int silent);
+void	rrr(t_stack *a, t_stack *b, int silent);
 
 /* PARSING */
 t_stack	*parse_to_stack(int argc, char **argv, t_options *options);

@@ -5,27 +5,28 @@ static int	execute_swap_push(char *line, t_stack *a, t_stack *b)
 {
 	if (ft_strcmp(line, "sa") == 0)
 	{
-		sa(a);
+		sa(a, 1);
 		return (1);
 	}
 	if (ft_strcmp(line, "sb") == 0)
 	{
-		sb(b, a);
+		sb(b, a, 1);
 		return (1);
 	}
 	if (ft_strcmp(line, "ss") == 0)
 	{
-		ss(a, b);
+		ss(a, b, 1);
 		return (1);
 	}
 	if (ft_strcmp(line, "pa") == 0)
 	{
-		pa(a, b);
+		pa(a, b, 1);
 		return (1);
 	}
 	if (ft_strcmp(line, "pb") == 0)
 	{
-		return (pb(a, b), 1);
+		pb(a, b, 1);
+		return (1);
 	}
 	return (0);
 }
@@ -34,17 +35,17 @@ static int	execute_rotate(char *line, t_stack *a, t_stack *b)
 {
 	if (ft_strcmp(line, "ra") == 0)
 	{
-		ra(a);
+		ra(a, 1);
 		return (1);
 	}
 	if (ft_strcmp(line, "rb") == 0)
 	{
-		rb(b, a);
+		rb(b, a, 1);
 		return (1);
 	}
 	if (ft_strcmp(line, "rr") == 0)
 	{
-		rr(a, b);
+		rr(a, b, 1);
 		return (1);
 	}
 	return (0);
@@ -54,17 +55,17 @@ static int	execute_reverse(char *line, t_stack *a, t_stack *b)
 {
 	if (ft_strcmp(line, "rra") == 0)
 	{
-		rra(a);
+		rra(a, 1);
 		return (1);
 	}
 	if (ft_strcmp(line, "rrb") == 0)
 	{
-		rrb(b, a);
+		rrb(b, a, 1);
 		return (1);
 	}
 	if (ft_strcmp(line, "rrr") == 0)
 	{
-		rrr(a, b);
+		rrr(a, b, 1);
 		return (1);
 	}
 	return (0);
