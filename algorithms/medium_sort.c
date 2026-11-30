@@ -6,22 +6,22 @@
 /*   By: ael-barh <ael-barh@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 15:13:56 by moslaoui          #+#    #+#             */
-/*   Updated: 2026/11/30 12:09:56 by ael-barh         ###   ########.fr       */
+/*   Updated: 2026/11/30 22:04:26 by ael-barh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static void	assign_index(t_node *node)
+static void	assign_index(t_stack *stack)
 {
 	t_node	*current;
 	t_node	*others;
 
-	current = node;
+	current = stack->top;
 	while (current)
 	{
 		current->index = 0;
-		others = node;
+		others = stack->top;
 		while (others)
 		{
 			if (current->value > others->value)
@@ -120,7 +120,7 @@ void	chunk_sort(t_stack *a, size_t digit_nb)
 	if (!b)
 		return ;
 	chunk_size = (ft_sqrt(digit_nb) * 14) / 10;
-	assign_index(a->top);
+	assign_index(a);
 	push_chunks(a, b, chunk_size);
 	push_back(a, b);
 	free_stack(b);

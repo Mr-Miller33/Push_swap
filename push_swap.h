@@ -48,7 +48,7 @@ typedef enum e_strategy
 typedef struct s_options
 {
 	t_strategy	strategy;
-	int			bench;
+	int			bench; 
 }	t_options;
 
 /* STACK FUNCTIONS */

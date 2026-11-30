@@ -1,25 +1,23 @@
 
 #include "push_swap.h"
 
-static void	give_node_index(t_stack *a)
+static void	assign_index(t_stack *stack)
 {
-	t_node	*all;
-	t_node	*node;
-	int		n;
+	t_node	*current;
+	t_node	*others;
 
-	all = a->top;
-	while (all)
+	current = stack->top;
+	while (current)
 	{
-		node = a->top;
-		n = 0;
-		while (node)
+		current->index = 0;
+		others = stack->top;
+		while (others)
 		{
-			if (node->value < all->value)
-				n++;
-			node = node->next;
+			if (current->value > others->value)
+				current->index++;
+			others = others->next;
 		}
-		all->index = n;
-		all = all->next;
+		current = current->next;
 	}
 }
 static void execute_passes(t_stack *a, t_stack *b, int size, int max_bits)
@@ -56,7 +54,7 @@ void	radix_sort(t_stack *a)
 	b = create_stack();
 	if (!b)
 		return ;
-	give_node_index(a);
+	assign_index(a);
 	size = a->size;
 	max_bits = 0;
 	while (((size - 1) >> max_bits) != 0)
