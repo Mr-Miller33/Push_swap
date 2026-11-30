@@ -6,7 +6,7 @@
 /*   By: ael-barh <ael-barh@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 15:13:56 by moslaoui          #+#    #+#             */
-/*   Updated: 2026/11/29 15:16:42 by ael-barh         ###   ########.fr       */
+/*   Updated: 2026/11/30 12:09:56 by ael-barh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -123,5 +123,5 @@ void	chunk_sort(t_stack *a, size_t digit_nb)
 	assign_index(a->top);
 	push_chunks(a, b, chunk_size);
 	push_back(a, b);
-	free(b);
+	free_stack(b);
 }
