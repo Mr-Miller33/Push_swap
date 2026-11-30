@@ -105,7 +105,7 @@ int			ft_strcmp(const char *s1, const char *s2);
 float	disorder(t_stack *stack);
 
 /* ALGORITHMS */
-char	*algo_printer(int selection);
+char	*algo_printer(int selection, float disorder);
 void	algo_selector(int selection, t_stack *a, float disorder);
 void	selection_sort(t_stack *stack);
 void	chunk_sort(t_stack *A, size_t digit_nb);

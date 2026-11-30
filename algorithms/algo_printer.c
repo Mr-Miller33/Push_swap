@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-char	*algo_printer(int selection)
+char	*algo_printer(int selection, float disorder)
 {
 	if (selection == SIMPLE)
 		return ("Simple / O(n^2)");
@@ -21,6 +21,18 @@ char	*algo_printer(int selection)
 	if (selection == COMPLEX)
 		return ("Complex / O(nlogn)");
 	if (selection == ADAPTIVE)
-		return ("Adaptive");
-	return ("Adaptive");
+	{
+		if (disorder < 0.2) 
+			return ("Adaptive / O(n^2)");
+		else if (disorder < 0.5)
+			return ("Adaptive /  O(n√n)");
+		else
+			return ("Adaptive / O(nlogn)");
+	}
+	if (disorder < 0.2) 
+		return ("Adaptive / O(n^2)");
+	else if (disorder < 0.5)
+		return ("Adaptive /  O(n√n)");
+	else
+		return ("Adaptive / O(nlogn)");
 }
