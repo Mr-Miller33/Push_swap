@@ -21,5 +21,7 @@ int main(int argc, char **argv)
 	else
     	write(1, "KO\n", 3);
 
+	free_stack(a);
+	free_stack(b);
 	return 0;
 }
