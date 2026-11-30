@@ -22,7 +22,6 @@ typedef struct s_stack
 
 typedef enum operations
 {
-	OP_ERROR = -1,
 	P_A,
 	P_B,
 	S_A,
