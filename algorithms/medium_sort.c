@@ -6,7 +6,7 @@
 /*   By: ael-barh <ael-barh@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 15:13:56 by moslaoui          #+#    #+#             */
-/*   Updated: 2026/11/30 22:04:26 by ael-barh         ###   ########.fr       */
+/*   Updated: 2026/12/01 10:07:00 by ael-barh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,7 +62,7 @@ static int	find_position(t_stack *b)
 	int		pos;
 	int		max_pos;
 	int		max_index;
-	
+
 	node = b->top;
 	pos = 0;
 	max_pos = 0;
@@ -111,8 +111,8 @@ static void	push_back(t_stack *a, t_stack *b)
 
 void	chunk_sort(t_stack *a, size_t digit_nb)
 {
-	int			chunk_size;
-	t_stack		*b;
+	int		chunk_size;
+	t_stack	*b;
 
 	if (digit_nb < 2)
 		return ;

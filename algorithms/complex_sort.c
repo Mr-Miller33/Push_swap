@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   complex_sort.c                                     :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: ael-barh <ael-barh@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/22 10:34:50 by ael-barh          #+#    #+#             */
+/*   Updated: 2026/12/01 10:07:00 by ael-barh         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "push_swap.h"
 
@@ -20,10 +31,11 @@ static void	assign_index(t_stack *stack)
 		current = current->next;
 	}
 }
-static void execute_passes(t_stack *a, t_stack *b, int size, int max_bits)
+
+static void	execute_passes(t_stack *a, t_stack *b, int size, int max_bits)
 {
-	int		i;
-	int		j;
+	int	i;
+	int	j;
 
 	i = 0;
 	while (i < max_bits)
