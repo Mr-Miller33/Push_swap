@@ -6,7 +6,7 @@
 /*   By: ael-barh <ael-barh@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 15:13:56 by moslaoui          #+#    #+#             */
-/*   Updated: 2026/12/01 10:07:00 by ael-barh         ###   ########.fr       */
+/*   Updated: 2026/12/02 14:43:18 by ael-barh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -114,7 +114,7 @@ void	chunk_sort(t_stack *a, size_t digit_nb)
 	int		chunk_size;
 	t_stack	*b;
 
-	if (digit_nb < 2 || is_sorted(a)
+	if (digit_nb < 2 || is_sorted(a))
 		return ;
 	b = create_stack();
 	if (!b)
