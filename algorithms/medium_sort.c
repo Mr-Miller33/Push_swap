@@ -114,7 +114,7 @@ void	chunk_sort(t_stack *a, size_t digit_nb)
 	int		chunk_size;
 	t_stack	*b;
 
-	if (digit_nb < 2)
+	if (digit_nb < 2 || is_sorted(a)
 		return ;
 	b = create_stack();
 	if (!b)
