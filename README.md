@@ -73,4 +73,4 @@ The program calculates the proportion of inverted pairs (disorder) and selects S
 - [Radix Sort — GeeksforGeeks](https://www.geeksforgeeks.org/dsa/radix-sort/) — the principle of sorting by successive digits or bits.
 - *The C Programming Language*, B. W. Kernighan and D. M. Ritchie — pointers, structures, and dynamic memory.
 
-**Use of AI:** AI was used as a learning and debugging assistant to explain C concepts (pointers, memory, file descriptors), discuss sorting algorithms and complexity, review code, and suggest tests and possible improvements for parsing, operations, and the checker.
+**Use of AI:** AI was used as a learning and debugging assistant to explain C concepts (pointers, memory, file descriptors), discuss sorting algorithms and complexity, and suggest tests and possible improvements for parsing, operations, and the checker.
